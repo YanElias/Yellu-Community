@@ -2,41 +2,158 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5c928"><meta name="description" content="Yellu Community — novidades, projetos e um espaço para quem acompanha o Yellu.">
-<title>Yellu Community — O universo do Yellu</title>
+<meta name="theme-color" content="#f5c928"><meta name="description" content="Yellu Community — um espaço para quem acompanha o Yellu.">
+<title>Yellu Community</title>
 <style>
-:root{color-scheme:light;--y:#f5c928;--ink:#171717;--muted:#777;--bg:#f5f5f3;--surface:#fff;--line:#e8e8e5;--soft:#fff3bf;--shadow:0 15px 35px #0000000a}
-:root.dark{color-scheme:dark;--ink:#f4f4f1;--muted:#aaa;--bg:#111210;--surface:#1c1d1a;--line:#30312d;--soft:#3b3418;--shadow:0 15px 35px #00000030}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.025em;transition:background .2s,color .2s}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-header{height:68px;position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-size:18px;font-weight:800;letter-spacing:-.06em;display:flex;align-items:center;gap:9px}.logo{width:30px;height:30px;background:var(--y);border-radius:10px;display:grid;place-items:center;font-weight:900;color:#171717}.navlinks{display:flex;gap:23px;font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--ink)}.navtools{display:flex;align-items:center;gap:8px}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 18px;background:#171717;color:white;font-size:13px;font-weight:700;transition:.2s}.navbtn:hover,.btn:hover{transform:translateY(-2px);background:#333}.iconbtn{width:39px;height:39px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:50%;font-size:17px}
-.hero{text-align:center;padding:85px 0 62px}.eyebrow{display:inline-block;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:12px;color:var(--muted)}.eyebrow i{display:inline-block;width:7px;height:7px;background:#2db879;border-radius:50%;margin-right:7px}h1{font-size:clamp(58px,10vw,105px);line-height:.92;letter-spacing:-.09em;margin:25px 0 20px;font-weight:850}.mark{position:relative;z-index:0;white-space:nowrap}.mark:after{content:"";position:absolute;z-index:-1;left:-3px;right:-3px;bottom:7px;height:22%;background:var(--y);border-radius:5px;transform:rotate(-2deg)}.hero p{max-width:540px;margin:0 auto 25px;color:var(--muted);font-size:18px;line-height:1.55}.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.btn.light{background:var(--surface);color:var(--ink);border:1px solid var(--line)}.art{height:185px;max-width:760px;margin:50px auto 0;border-radius:28px;background:linear-gradient(120deg,#f9df77,#f4c72b 55%,#f8e6a7);display:grid;place-items:center;overflow:hidden;position:relative;color:#171717}.art:before,.art:after{content:"";position:absolute;border:1px solid #ffffff88;border-radius:50%;width:340px;height:340px}.art:after{width:490px;height:490px}.art strong{font-size:clamp(54px,10vw,94px);letter-spacing:-.1em;transform:rotate(-4deg)}
-section.content{padding:44px 0}.over{font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.heading{font-size:clamp(30px,5vw,44px);letter-spacing:-.07em;margin:8px 0 23px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:var(--surface);border:1px solid var(--line);border-radius:23px;padding:24px;min-height:195px;transition:.2s}.card:hover,.social:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.ico{width:42px;height:42px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:20px;margin-bottom:22px}.card h3{margin:0 0 8px;font-size:19px;letter-spacing:-.05em}.card p,.update p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}.status{display:inline-flex;margin-top:15px;border-radius:999px;padding:6px 9px;background:var(--soft);color:#987500;font-size:10px;font-weight:800;letter-spacing:.04em}.updates{display:grid;grid-template-columns:1fr 1fr;gap:15px}.update{background:var(--surface);border:1px solid var(--line);border-radius:21px;padding:23px}.tag{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#a17d00;font-weight:800}.update h3{font-size:19px;margin:10px 0 7px;letter-spacing:-.04em}
-.about{background:#171717;color:white;border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr 200px;gap:25px;align-items:center}.about .over{color:#d8bd4e}.about h2{font-size:clamp(34px,5vw,51px);line-height:1;letter-spacing:-.07em;margin:10px 0 15px}.about p{color:#aaa;line-height:1.6;max-width:470px;font-size:15px}.abouticon{width:185px;aspect-ratio:1;border-radius:38px;background:var(--y);display:grid;place-items:center;color:#171717;font-size:90px;font-weight:900;transform:rotate(5deg)}
-.socials{display:grid;grid-template-columns:1fr 1fr;gap:15px}.social{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;align-items:center;gap:16px;transition:.2s}.social-icon{width:52px;height:52px;border-radius:17px;background:var(--soft);display:grid;place-items:center;font-size:23px;flex-shrink:0}.social h3{margin:0 0 4px;font-size:18px;letter-spacing:-.04em}.social p{margin:0;color:var(--muted);font-size:13px}.social .arrow{margin-left:auto;font-size:20px;color:var(--muted)}
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:18px 20px}.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"＋";color:var(--muted)}.faq details[open] summary:after{content:"−"}.faq details p{color:var(--muted);font-size:14px;line-height:1.55;margin:13px 0 0}
-.join{margin:35px 0 65px;padding:45px 20px;background:var(--y);border-radius:28px;text-align:center;color:#171717}.join h2{font-size:clamp(32px,5vw,46px);letter-spacing:-.07em;margin:0 0 10px}.join p{color:#5e4d13;margin:0 auto 20px;max-width:450px;line-height:1.5;font-size:15px}.join .btn{background:#171717}
-footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px}.foot b{color:var(--ink)}.footlinks{display:flex;gap:16px}.footlinks a:hover{text-decoration:underline}
-#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#171717;color:white;padding:12px 17px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:20}#toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:700px){.navlinks{display:none}.navbtn{padding:10px 13px}.hero{padding:65px 0 42px}.hero p{font-size:16px}.art{height:140px;margin-top:35px}.cards{grid-template-columns:1fr}.card{min-height:unset}.updates,.socials,.faq{grid-template-columns:1fr}.about{grid-template-columns:1fr;padding:28px}.abouticon{width:115px;border-radius:25px;font-size:58px}.foot{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+:root{color-scheme:light;--yellow:#f5c928;--ink:#191919;--muted:#777;--bg:#f5f5f2;--panel:#fff;--line:#e8e8e4;--soft:#fff4c9;--danger:#c33;--shadow:0 18px 50px #0000000b}
+:root.dark{color-scheme:dark;--ink:#f5f5f1;--muted:#a5a59e;--bg:#111210;--panel:#1c1d1a;--line:#30312d;--soft:#3b3418;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.02em}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.hidden{display:none!important}
+.top{height:66px;position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.topin{height:100%;max-width:1200px;padding:0 22px;margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;letter-spacing:-.06em}.logo{height:31px;width:31px;border-radius:10px;background:var(--yellow);color:#171717;display:grid;place-items:center;font-weight:950}.topright{display:flex;align-items:center;gap:9px}.userchip{font-size:13px;color:var(--muted);max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btn{border:0;border-radius:999px;padding:11px 17px;background:#191919;color:white;font-weight:750;font-size:13px}.btn.yellow{background:var(--yellow);color:#191919}.btn.ghost{background:var(--panel);color:var(--ink);border:1px solid var(--line)}.btn.danger{background:#a72d2d;color:white}.iconbtn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+main{max-width:1200px;margin:auto;padding:28px 22px 60px}.welcome{padding:52px 15px 44px;text-align:center}.eyebrow{display:inline-flex;gap:7px;align-items:center;padding:8px 13px;border:1px solid var(--line);border-radius:99px;background:var(--panel);font-size:12px;color:var(--muted)}.dot{height:7px;width:7px;background:#2cb879;border-radius:50%}h1{font-size:clamp(52px,9vw,90px);letter-spacing:-.095em;line-height:.94;margin:23px 0 17px}.highlight{position:relative;z-index:0}.highlight:after{content:"";position:absolute;z-index:-1;left:-3px;right:-3px;bottom:7px;height:23%;background:var(--yellow);transform:rotate(-2deg);border-radius:4px}.welcome p{max-width:540px;margin:0 auto 24px;color:var(--muted);font-size:17px;line-height:1.55}.welcomeActions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.sectionTitle{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);font-weight:850;margin-bottom:9px}.heading{font-size:35px;letter-spacing:-.07em;margin:0 0 20px}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:23px}.feature .emoji{font-size:24px;margin-bottom:17px}.feature h3{font-size:18px;margin:0 0 7px}.feature p{font-size:13px;color:var(--muted);line-height:1.55;margin:0}
+.authbox{width:min(440px,100%);margin:35px auto;background:var(--panel);border:1px solid var(--line);border-radius:25px;padding:27px;box-shadow:var(--shadow)}.authbox h2{font-size:29px;letter-spacing:-.07em;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 21px}.field{display:grid;gap:7px;margin:13px 0}.field label{font-size:12px;font-weight:750;color:var(--muted)}.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:13px;background:var(--bg);color:var(--ink);padding:13px 14px;outline:none}.field input:focus,.field textarea:focus{border-color:#d6ad13;box-shadow:0 0 0 3px #f5c92833}.field textarea{min-height:100px;resize:vertical}.authbox .btn{width:100%;padding:14px}.switch{text-align:center;font-size:13px;color:var(--muted);margin:17px 0 0}.linkbtn{border:0;background:none;color:var(--ink);text-decoration:underline;font-weight:750}
+.notice{padding:12px 14px;border-radius:12px;background:var(--soft);color:var(--ink);font-size:13px;line-height:1.45;margin:12px 0}.error{background:#ffe5e5;color:#8a2020}.success{background:#e3f7e9;color:#176337}
+.app{display:grid;grid-template-columns:230px minmax(0,1fr);gap:17px;min-height:calc(100vh - 130px)}.sidebar,.chatpanel,.profilepanel{background:var(--panel);border:1px solid var(--line);border-radius:22px}.sidebar{padding:17px;display:flex;flex-direction:column}.sidehead{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);font-weight:850;margin:8px 8px 12px}.channel{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:transparent;color:var(--muted);padding:11px 12px;border-radius:12px;font-size:14px}.channel:hover,.channel.active{background:var(--soft);color:var(--ink)}.hash{font-size:18px;color:#b28d09}.sidebottom{margin-top:auto;padding-top:18px;border-top:1px solid var(--line)}.myroom{display:flex;align-items:center;gap:11px;padding:10px 7px}.avatar{width:36px;height:36px;border-radius:13px;background:var(--yellow);color:#191919;display:grid;place-items:center;font-weight:900;flex-shrink:0}.myroom strong{display:block;font-size:13px}.myroom small{color:var(--muted);font-size:11px}
+.chatpanel{display:flex;flex-direction:column;min-height:600px;overflow:hidden}.chathead{padding:19px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}.chathead h2{font-size:20px;margin:0 0 3px;letter-spacing:-.05em}.chathead p{font-size:12px;color:var(--muted);margin:0}.messages{padding:20px 22px;display:flex;flex-direction:column;gap:15px;flex:1;overflow:auto;max-height:calc(100vh - 310px);min-height:360px}.empty{text-align:center;color:var(--muted);margin:auto;max-width:300px;line-height:1.5;font-size:14px}.message{display:flex;gap:10px;align-items:flex-start;max-width:850px}.message .avatar{width:33px;height:33px;border-radius:11px;font-size:12px}.msgbody{min-width:0}.msgmeta{display:flex;align-items:baseline;gap:9px;margin:1px 0 4px}.msgmeta strong{font-size:13px}.msgmeta time{font-size:10px;color:var(--muted)}.msgtext{font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}.composer{border-top:1px solid var(--line);padding:15px;display:flex;gap:10px}.composer input{min-width:0;flex:1;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);padding:13px 15px;outline:none}.composer input:focus{border-color:#d6ad13}.composer button{min-width:95px}
+.profilepanel{grid-column:2;padding:24px;max-width:650px}.profiletop{display:flex;gap:15px;align-items:center;margin-bottom:22px}.profiletop .avatar{width:64px;height:64px;border-radius:20px;font-size:22px}.profiletop h2{font-size:25px;letter-spacing:-.06em;margin:0 0 3px}.profiletop p{color:var(--muted);font-size:12px;margin:0}
+.mobileChannels{display:none}.footer{text-align:center;color:var(--muted);font-size:11px;padding:25px 0 0}
+@media(max-width:760px){main{padding:14px 12px 40px}.topin{padding:0 13px}.userchip{display:none}.welcome{padding:45px 5px 35px}.welcome p{font-size:15px}.featuregrid{grid-template-columns:1fr}.app{grid-template-columns:1fr;min-height:unset}.sidebar{padding:11px;order:1}.sidebar .sidehead,.sidebar .sidebottom{display:none}.channels{display:flex;gap:6px;overflow:auto}.channel{width:auto;white-space:nowrap;padding:10px 12px}.chatpanel{order:2;min-height:calc(100vh - 190px)}.messages{max-height:calc(100vh - 310px);min-height:300px;padding:16px}.chathead{padding:15px}.composer{padding:10px}.profilepanel{grid-column:1;order:2}.chatpanel.profilehidden{display:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="logo">Y</span> Yellu Community</a><nav class="navlinks"><a href="#novidades">Novidades</a><a href="#projetos">Projetos</a><a href="#redes">Minhas redes</a><a href="#faq">Dúvidas</a></nav><div class="navtools"><button class="iconbtn" id="themeToggle" aria-label="Ativar modo escuro" title="Alternar tema">☾</button><a class="navbtn" href="https://www.youtube.com/@BFYelluFNF" target="_blank" rel="noreferrer">Meu YouTube ↗</a></div></div></header>
+<header class="top"><div class="topin"><a class="brand" href="#"><span class="logo">Y</span> Yellu Community</a><div class="topright"><span id="userChip" class="userchip"></span><button id="themeToggle" class="iconbtn" title="Alternar tema" aria-label="Alternar tema">☾</button><button id="headerAuth" class="btn yellow">Entrar</button></div></div></header>
 <main>
-<div class="wrap hero"><div class="eyebrow"><i></i> Um espaço feito com criatividade</div><h1>O universo<br>do <span class="mark">Yellu.</span></h1><p>Bem-vindo à minha comunidade! Um cantinho para acompanhar novidades, descobrir projetos e fazer parte do que vem por aí.</p><div class="buttons"><a class="btn" href="#novidades">Explorar comunidade ↓</a><a class="btn light" href="#redes">Acompanhar o Yellu ↗</a></div><div class="art"><strong>YELLU</strong></div></div>
-<section class="content wrap" id="novidades"><div class="over">Fique por dentro</div><h2 class="heading">O que acontece por aqui.</h2><div class="updates"><article class="update"><div class="tag">Atualização 03</div><h3>Mais coisas para explorar! ✨</h3><p>Agora o site tem modo escuro, uma área de dúvidas e uma vitrine para acompanhar os projetos.</p></article><article class="update"><div class="tag">Em construção</div><h3>Tem muita coisa vindo aí.</h3><p>Este espaço vai crescer junto com os projetos, ideias e novidades da comunidade.</p></article></div></section>
-<section class="content wrap" id="projetos"><div class="over">Feito com curiosidade</div><h2 class="heading">Projetos e interesses.</h2><div class="cards"><article class="card"><div class="ico">🎮</div><h3>Games</h3><p>Ideias de jogos, experiências e projetos para jogar e criar.</p><span class="status">EM DESENVOLVIMENTO</span></article><article class="card"><div class="ico">💻</div><h3>Tecnologia</h3><p>Experimentos com programação, computadores e novas ferramentas.</p><span class="status">SEMPRE EXPLORANDO</span></article><article class="card"><div class="ico">🎨</div><h3>Criações</h3><p>Design, conceitos e coisas diferentes que nascem de uma ideia.</p><span class="status">NOVAS IDEIAS</span></article></div></section>
-<section class="content wrap" id="redes"><div class="over">Continue por perto</div><h2 class="heading">Acompanhe o Yellu.</h2><div class="socials"><a class="social" href="https://www.youtube.com/@BFYelluFNF" target="_blank" rel="noreferrer"><div class="social-icon">▶</div><div><h3>YouTube</h3><p>@BFYelluFNF · Vídeos e novidades</p></div><span class="arrow">↗</span></a><a class="social" href="https://www.tiktok.com/@yaneliasttk" target="_blank" rel="noreferrer"><div class="social-icon">♪</div><div><h3>TikTok</h3><p>@yaneliasttk · Conteúdos rápidos</p></div><span class="arrow">↗</span></a><a class="social" href="https://github.com/YanElias" target="_blank" rel="noreferrer"><div class="social-icon">⌘</div><div><h3>GitHub</h3><p>Projetos e experiências</p></div><span class="arrow">↗</span></a></div></section>
-<section class="content wrap" id="sobre"><div class="about"><div><div class="over">Quem está por trás</div><h2>Prazer,<br>eu sou o Yellu.</h2><p>Gosto de criar, explorar tecnologia e transformar ideias em projetos. Esta comunidade é o ponto de encontro para compartilhar essa jornada.</p><a class="btn light" href="https://github.com/YanElias" target="_blank" rel="noreferrer">Conhecer meu GitHub ↗</a></div><div class="abouticon">Y.</div></div></section>
-<section class="content wrap" id="faq"><div class="over">Perguntas frequentes</div><h2 class="heading">Dúvidas? Vamos lá.</h2><div class="faq"><details><summary>O que é a Yellu Community?</summary><p>É o cantinho oficial para acompanhar meus projetos, novidades e links importantes.</p></details><details><summary>O site já tem cadastro?</summary><p>Ainda não. Esta versão é uma página pública; contas e publicações de visitantes exigem um sistema com banco de dados.</p></details><details><summary>Onde vejo os vídeos?</summary><p>Na seção Minhas redes, toque em YouTube para abrir o canal atual.</p></details><details><summary>Como acompanho os projetos?</summary><p>Volte à seção Projetos e acompanhe as próximas atualizações desta página.</p></details></div></section>
-<section class="wrap"><div class="join"><h2>Que bom ter você aqui.</h2><p>Faça parte dessa jornada: acompanhe os conteúdos e volte sempre para descobrir as próximas novidades.</p><a class="btn" href="https://www.youtube.com/@BFYelluFNF" target="_blank" rel="noreferrer">Inscrever-se no YouTube ↗</a></div></section>
-</main><footer><div class="wrap foot"><div><b>Yellu Community</b> · Feito com 💛</div><div class="footlinks"><a href="https://www.youtube.com/@BFYelluFNF" target="_blank" rel="noreferrer">YouTube</a><a href="https://www.tiktok.com/@yaneliasttk" target="_blank" rel="noreferrer">TikTok</a><a href="https://github.com/YanElias" target="_blank" rel="noreferrer">GitHub</a></div><div>© <span id="year"></span> Yellu</div></div></footer>
-<div id="toast" role="status" aria-live="polite"></div>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const root=document.documentElement,themeButton=document.getElementById('themeToggle');
-function setTheme(dark){root.classList.toggle('dark',dark);themeButton.textContent=dark?'☀':'☾';themeButton.setAttribute('aria-label',dark?'Ativar modo claro':'Ativar modo escuro');document.querySelector('meta[name="theme-color"]').content=dark?'#111210':'#f5c928'}
-let dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;setTheme(dark);themeButton.addEventListener('click',()=>{dark=!dark;setTheme(dark)});
+<section id="landing">
+ <div class="welcome"><div class="eyebrow"><span class="dot"></span> Um espaço feito com criatividade</div><h1>O universo<br>do <span class="highlight">Yellu.</span></h1><p>Um cantinho para encontrar outros inscritos, conversar, compartilhar memes e mostrar suas criações. Chega mais! 💛</p><div class="welcomeActions"><button class="btn yellow" id="joinBtn">Entrar na comunidade</button><a class="btn ghost" href="https://www.youtube.com/@BFYelluFNF" target="_blank" rel="noreferrer">Meu YouTube ↗</a></div></div>
+ <div class="sectionTitle">Seu espaço na internet</div><h2 class="heading">Feito para a comunidade.</h2><div class="featuregrid"><article class="feature"><div class="emoji">💬</div><h3>Canais ao vivo</h3><p>Converse com a galera em salas de assuntos diferentes.</p></article><article class="feature"><div class="emoji">🏡</div><h3>Seu quartinho</h3><p>Crie seu perfil, escolha como quer ser chamado e conte um pouco sobre você.</p></article><article class="feature"><div class="emoji">🎮</div><h3>Compartilhe ideias</h3><p>Fale de jogos, memes, vídeos e projetos com outros membros.</p></article></div>
+</section>
+<section id="authSection" class="hidden">
+ <div class="authbox"><h2 id="authTitle">Entre na comunidade.</h2><p class="sub" id="authSubtitle">Crie sua conta para abrir seu quartinho e conversar com a galera.</p>
+ <form id="authForm">
+  <div id="usernameField" class="field"><label for="username">Seu @ (sem espaços)</label><input id="username" minlength="3" maxlength="24" autocomplete="username" placeholder="ex.: yellu123" pattern="[A-Za-z0-9_]+" required></div>
+  <div id="displayField" class="field"><label for="displayName">Como quer aparecer?</label><input id="displayName" maxlength="40" placeholder="Seu nome de exibição"></div>
+  <div class="field"><label for="email">E-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@email.com" required></div>
+  <div class="field"><label for="password">Senha</label><input id="password" type="password" minlength="6" autocomplete="current-password" placeholder="Pelo menos 6 caracteres" required></div>
+  <div id="authNotice" class="notice hidden" role="status"></div><button class="btn yellow" id="authSubmit" type="submit">Criar minha conta</button>
+ </form><p class="switch"><span id="switchText">Já tem uma conta?</span> <button class="linkbtn" id="switchAuth" type="button">Entrar</button></p><p class="switch"><button class="linkbtn" id="backHome" type="button">← Voltar ao início</button></p></div>
+</section>
+<section id="community" class="hidden">
+ <div class="app">
+  <aside class="sidebar"><div class="sidehead">Canais da comunidade</div><nav class="channels" id="channelList"></nav><div class="sidebottom"><div class="sidehead">Seu espaço</div><div class="myroom"><div class="avatar" id="sideAvatar">Y</div><div><strong id="sideName">Membro</strong><small id="sideHandle">@membro</small></div></div><button class="channel" id="openProfile">⚙️　Editar meu quartinho</button><button class="channel" id="logoutBtn">↪　Sair da conta</button></div></aside>
+  <section id="chatPanel" class="chatpanel"><div class="chathead"><div><h2 id="channelTitle"># geral</h2><p id="channelDescription">Converse com toda a comunidade.</p></div><span class="eyebrow"><span class="dot"></span> Chat em tempo real</span></div><div id="messages" class="messages"><div class="empty">Carregando mensagens…</div></div><form id="composer" class="composer"><input id="messageInput" maxlength="2000" placeholder="Escreva uma mensagem…" autocomplete="off" required><button class="btn yellow" type="submit">Enviar ↗</button></form></section>
+  <section id="profilePanel" class="profilepanel hidden"><div class="profiletop"><div class="avatar" id="profileAvatar">Y</div><div><h2>Seu quartinho</h2><p id="profileHandle">@membro</p></div></div><form id="profileForm"><div class="field"><label for="profileDisplay">Nome de exibição</label><input id="profileDisplay" maxlength="40" required></div><div class="field"><label for="profileBio">Sobre você</label><textarea id="profileBio" maxlength="160" placeholder="Conte um pouquinho sobre você…"></textarea></div><div id="profileNotice" class="notice hidden"></div><button class="btn yellow" type="submit">Salvar meu quartinho</button> <button class="btn ghost" type="button" id="backChat">Voltar ao chat</button></form></section>
+ </div>
+</section>
+<div class="footer">Yellu Community · Feito com 💛</div>
+</main>
+<div id="toast" class="notice hidden" style="position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:20;box-shadow:var(--shadow);max-width:calc(100% - 30px)"></div>
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+const SUPABASE_URL = 'https://aqhsrkffbvzuvnbdclaj.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_rIBzHXQHVN-YVTGmdVjHuw_T8owZkhk';
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const $ = id => document.getElementById(id);
+const views = ['landing','authSection','community'];
+let currentUser = null, currentProfile = null, channels = [], activeChannel = null, messageSubscription = null, authMode = 'signup';
+let loadingMessages = false;
+
+function showView(name){ views.forEach(v => $(v).classList.toggle('hidden',v!==name)); }
+function notice(id,message,type=''){const el=$(id);el.textContent=message;el.className='notice'+(type?' '+type:'');el.classList.remove('hidden');}
+function clearNotice(id){$(id).classList.add('hidden');}
+function toast(message){const el=$('toast');el.textContent=message;el.classList.remove('hidden');setTimeout(()=>el.classList.add('hidden'),3000);}
+function safeText(value=''){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function initials(value='Y'){return Array.from(value.trim())[0]?.toUpperCase()||'Y';}
+function formatTime(value){return new Intl.DateTimeFormat('pt-BR',{hour:'2-digit',minute:'2-digit'}).format(new Date(value));}
+function setTheme(dark){document.documentElement.classList.toggle('dark',dark);$('themeToggle').textContent=dark?'☀':'☾';localStorage.setItem('yellu-theme',dark?'dark':'light');}
+$('themeToggle').addEventListener('click',()=>setTheme(!document.documentElement.classList.contains('dark')));
+setTheme(localStorage.getItem('yellu-theme')==='dark');
+
+function setAuthMode(mode){authMode=mode;const signup=mode==='signup';$('authTitle').textContent=signup?'Entre na comunidade.':'Que bom ter você de volta!';$('authSubtitle').textContent=signup?'Crie sua conta para abrir seu quartinho e conversar com a galera.':'Entre com seu e-mail e senha para voltar aos canais.';$('usernameField').classList.toggle('hidden',!signup);$('displayField').classList.toggle('hidden',!signup);$('username').required=signup;$('displayName').required=signup;$('authSubmit').textContent=signup?'Criar minha conta':'Entrar';$('switchText').textContent=signup?'Já tem uma conta?':'Ainda não tem conta?';$('switchAuth').textContent=signup?'Entrar':'Criar conta';$('password').autocomplete=signup?'new-password':'current-password';clearNotice('authNotice');}
+function openAuth(mode='signup'){setAuthMode(mode);showView('authSection');}
+$('joinBtn').addEventListener('click',()=>openAuth('signup'));
+$('headerAuth').addEventListener('click',()=>currentUser?showView('community'):openAuth('signin'));
+$('switchAuth').addEventListener('click',()=>setAuthMode(authMode==='signup'?'signin':'signup'));
+$('backHome').addEventListener('click',()=>showView('landing'));
+
+$('authForm').addEventListener('submit',async e=>{
+ e.preventDefault();clearNotice('authNotice');const email=$('email').value.trim(),password=$('password').value;
+ $('authSubmit').disabled=true;$('authSubmit').textContent='Aguarde…';
+ try{
+  if(authMode==='signup'){
+   const username=$('username').value.trim().toLowerCase(),displayName=$('displayName').value.trim();
+   if(!/^[a-z0-9_]{3,24}$/.test(username))throw new Error('O @ deve ter de 3 a 24 caracteres: letras, números ou _.');
+   const {data,error}=await supabase.auth.signUp({email,password,options:{data:{username,display_name:displayName}}});
+   if(error)throw error;
+   if(data.session){await enterCommunity(data.user);notice('authNotice','Conta criada! Seu quartinho já está pronto.','success');}
+   else notice('authNotice','Conta criada! Confira seu e-mail para confirmar o cadastro e depois entre por aqui.','success');
+  }else{
+   const {data,error}=await supabase.auth.signInWithPassword({email,password});if(error)throw error;await enterCommunity(data.user);
+  }
+ }catch(err){notice('authNotice',friendlyError(err.message),'error');}
+ finally{$('authSubmit').disabled=false;$('authSubmit').textContent=authMode==='signup'?'Criar minha conta':'Entrar';}
+});
+function friendlyError(message=''){if(/already registered|already been registered/i.test(message))return'Este e-mail já tem conta. Tente entrar.';if(/unique|duplicate key/i.test(message))return'Esse @ já está em uso. Escolha outro.';if(/invalid login credentials/i.test(message))return'E-mail ou senha incorretos.';if(/email not confirmed/i.test(message))return'Confirme seu e-mail antes de entrar.';return message;}
+
+async function enterCommunity(user){
+ currentUser=user;await loadProfile();$('headerAuth').textContent='Minha comunidade';$('userChip').textContent='@'+currentProfile.username;$('sideName').textContent=currentProfile.display_name;$('sideHandle').textContent='@'+currentProfile.username;$('sideAvatar').textContent=initials(currentProfile.display_name);$('profileAvatar').textContent=initials(currentProfile.display_name);$('profileHandle').textContent='@'+currentProfile.username;$('profileDisplay').value=currentProfile.display_name;$('profileBio').value=currentProfile.bio||'';
+ showView('community');await loadChannels();
+}
+async function loadProfile(){
+ let {data,error}=await supabase.from('profiles').select('*').eq('id',currentUser.id).maybeSingle();if(error)throw error;
+ if(!data){const meta=currentUser.user_metadata||{};const {data:created,error:createError}=await supabase.from('profiles').insert({id:currentUser.id,username:meta.username||('membro_'+currentUser.id.slice(0,8)),display_name:meta.display_name||'Novo membro'}).select().single();if(createError)throw createError;data=created;}
+ currentProfile=data;
+}
+async function loadChannels(){
+ const {data,error}=await supabase.from('channels').select('*').order('created_at');if(error)throw error;channels=data||[];
+ $('channelList').innerHTML=channels.map(ch=>'<button class="channel" data-channel="'+safeText(ch.id)+'"><span class="hash">#</span>'+safeText(ch.name)+'</button>').join('');
+ $('channelList').querySelectorAll('[data-channel]').forEach(btn=>btn.addEventListener('click',()=>selectChannel(btn.dataset.channel)));
+ if(channels.length){const initial=activeChannel&&channels.find(c=>c.id===activeChannel.id);await selectChannel((initial||channels[0]).id);}
+}
+async function selectChannel(id){
+ activeChannel=channels.find(c=>c.id===id);if(!activeChannel)return;
+ $('channelList').querySelectorAll('[data-channel]').forEach(b=>b.classList.toggle('active',b.dataset.channel===id));
+ $('channelTitle').textContent='# '+activeChannel.name;$('channelDescription').textContent=activeChannel.description||'Converse com a comunidade.';
+ $('profilePanel').classList.add('hidden');$('chatPanel').classList.remove('profilehidden');await loadMessages();
+ if(messageSubscription)await supabase.removeChannel(messageSubscription);
+ messageSubscription=supabase.channel('messages-'+id).on('postgres_changes',{event:'INSERT',schema:'public',table:'messages',filter:'channel_id=eq.'+id},payload=>appendMessage(payload.new)).subscribe();
+}
+async function loadMessages(){
+ if(loadingMessages)return;loadingMessages=true;$('messages').innerHTML='<div class="empty">Carregando mensagens…</div>';
+ try{const {data,error}=await supabase.from('messages').select('id,content,created_at,user_id,profiles(username,display_name)').eq('channel_id',activeChannel.id).order('created_at',{ascending:true}).limit(100);if(error)throw error;
+  $('messages').innerHTML='';if(!data.length)$('messages').innerHTML='<div class="empty">Ainda não tem mensagens por aqui.<br>Que tal começar a conversa? 👋</div>';
+  data.forEach(appendMessage);scrollMessages();
+ }catch(err){$('messages').innerHTML='<div class="empty">Não consegui carregar as mensagens: '+safeText(err.message)+'</div>';}
+ finally{loadingMessages=false;}
+}
+function appendMessage(msg){
+ if(!activeChannel||msg.channel_id!==activeChannel.id)return;
+ if($('messages').querySelector('[data-message="'+msg.id+'"]'))return;
+ const profile=msg.profiles||{},name=profile.display_name||profile.username||'Membro';
+ const empty=$('messages').querySelector('.empty');if(empty)empty.remove();
+ const el=document.createElement('article');el.className='message';el.dataset.message=msg.id;
+ el.innerHTML='<div class="avatar">'+safeText(initials(name))+'</div><div class="msgbody"><div class="msgmeta"><strong>'+safeText(name)+'</strong><time>'+safeText(formatTime(msg.created_at))+'</time></div><div class="msgtext">'+safeText(msg.content)+'</div></div>';
+ $('messages').append(el);scrollMessages();
+}
+function scrollMessages(){$('messages').scrollTop=$('messages').scrollHeight;}
+$('composer').addEventListener('submit',async e=>{
+ e.preventDefault();const input=$('messageInput'),content=input.value.trim();if(!content||!activeChannel)return;
+ const button=$('composer').querySelector('button');button.disabled=true;
+ try{const {error}=await supabase.from('messages').insert({channel_id:activeChannel.id,user_id:currentUser.id,content});if(error)throw error;input.value='';}
+ catch(err){toast('Não foi possível enviar: '+err.message);}
+ finally{button.disabled=false;input.focus();}
+});
+$('openProfile').addEventListener('click',()=>{$('chatPanel').classList.add('profilehidden');$('profilePanel').classList.remove('hidden');});
+$('backChat').addEventListener('click',()=>{$('profilePanel').classList.add('hidden');$('chatPanel').classList.remove('profilehidden');});
+$('profileForm').addEventListener('submit',async e=>{
+ e.preventDefault();clearNotice('profileNotice');const display_name=$('profileDisplay').value.trim(),bio=$('profileBio').value.trim();
+ try{const {data,error}=await supabase.from('profiles').update({display_name,bio}).eq('id',currentUser.id).select().single();if(error)throw error;currentProfile=data;$('sideName').textContent=data.display_name;$('sideAvatar').textContent=initials(data.display_name);$('profileAvatar').textContent=initials(data.display_name);$('userChip').textContent='@'+data.username;notice('profileNotice','Quartinho atualizado! 💛','success');}
+ catch(err){notice('profileNotice',err.message,'error');}
+});
+async function logout(){if(messageSubscription)await supabase.removeChannel(messageSubscription);await supabase.auth.signOut();currentUser=null;currentProfile=null;activeChannel=null;$('headerAuth').textContent='Entrar';$('userChip').textContent='';showView('landing');}
+$('logoutBtn').addEventListener('click',logout);
+supabase.auth.onAuthStateChange((event,session)=>{if(event==='SIGNED_OUT'){currentUser=null;currentProfile=null;showView('landing');$('headerAuth').textContent='Entrar';$('userChip').textContent='';}});
+(async()=>{const {data:{session}}=await supabase.auth.getSession();if(session?.user){try{await enterCommunity(session.user);}catch(err){showView('landing');toast('Erro ao abrir sua comunidade: '+err.message);}}})();
 </script>
 </body></html>
